@@ -8,10 +8,10 @@ This app demonstrates basic **authentication (login/logout)**, **profile display
 ## 🖼️ Preview
 
 <p align="center">
-  <img src="./assets/login.PNG" alt="App Preview" width="300"/>
-  <img src="./assets/home.PNG" alt="App Preview" width="300"/>
-  <img src="./assets/profil.PNG" alt="App Preview" width="300"/>
-  <img src="./assets/produk.PNG" alt="App Preview" width="300"/>
+  <img src="./assets/login.png" alt="App Preview" width="300"/>
+  <img src="./assets/home.png" alt="App Preview" width="300"/>
+  <img src="./assets/profil.png" alt="App Preview" width="300"/>
+  <img src="./assets/produk.png" alt="App Preview" width="300"/>
 </p>
 
 > 💡 You can replace `preview.png` with your own screenshot — just put it in the project root folder.
